@@ -1,1 +1,2 @@
-# earnings-manipulation-svm2
+# earnings-manipulation-svm
+Streamlit app for earnings manipulation detection
